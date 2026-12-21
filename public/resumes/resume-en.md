@@ -78,7 +78,7 @@ Blips | Sep/2024 – Jun/2025
 
 ### Software Engineer
 
-Digiall | Jan/2023 – Sep/2024
+Digiall | Dec/2022 – Sep/2024
 
 * Developed APIs and microservices for enterprise integrations.
 * Processed large volumes of data in REST, JSON, and XML formats.
@@ -89,7 +89,18 @@ Digiall | Jan/2023 – Sep/2024
 
 ### Software Engineer
 
-Frotacard | Jun/2021 – Dec/2022
+Blips | Jun/2021 – Dec/2022
+
+* Co-designed and implemented the transformation of a Flask monolith into a distributed microservices architecture on GCP, enabling the platform to become a white-label solution for external companies.
+* Developed and maintained Python/Flask APIs and microservices, implementing new features and progressively decomposing the legacy system.
+* Managed cloud infrastructure using GCP (Cloud Run, Cloud Functions, Pub/Sub, Secret Manager, IAM) and Terraform, with automated CI/CD through GitLab and GitHub Actions.
+* Developed automated tests with Pytest and worked with MongoDB for data persistence and service integration.
+
+**Technologies:** Python, FastAPI, Flask, PostgreSQL, AWS, Terraform
+
+### Software Engineer
+
+Frotacard | Jun/2020 – Dec/2021
 
 * Maintained and implemented features in APIs and microservices.
 * Developed infrastructure using Google Cloud Platform services.

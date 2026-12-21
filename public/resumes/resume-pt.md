@@ -85,6 +85,18 @@ Digiall | Jan/2023 – Set/2024
 
 **Tecnologias:** Python, FastAPI, PostgreSQL, AWS Lambda, API Gateway, S3
 
+### Software Engineer
+
+Blips | Jun/2021 – Dec/2022
+
+* Co-desenvolvimento e implementação da transformação de um monólito em Flask numa arquitetura distribuída de microsserviços em GCP, permitindo a evolução da plataforma para uma solução white-label destinada a empresas externas.
+* Desenvolvimento e manutenção de APIs e microsserviços em Python/Flask, implementação de novas funcionalidades e decomposição progressiva do sistema legado.
+* Gestão da infraestrutura em nuvem utilizando GCP (Cloud Run, Cloud Functions, Pub/Sub, Secret Manager e IAM) e Terraform, com pipelines de CI/CD automatizados através do GitLab e GitHub Actions.
+* Desenvolvimento de testes automatizados com Pytest e utilização de MongoDB para persistência de dados e integração entre serviços.
+
+**Tecnologias:** Python, FastAPI, Flask, PostgreSQL, AWS, Terraform
+
+
 ### Engenheiro de Software
 
 Frotacard | Jun/2021 – Dez/2022
